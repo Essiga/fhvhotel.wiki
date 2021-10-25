@@ -26,7 +26,7 @@ By no means are these branches “special” from a technical perspective. The b
 May branch off from:  
 _develop_  
 Must merge back into:  
-_develop  _
+_develop_  
 Branch naming convention:  
 _anything except master, develop, release-*, or hotfix-*_
 

@@ -45,7 +45,7 @@ Switched to a new branch "myfeature"
 #### Incorporating a finished feature on develop 
 Finished features may be merged into the develop branch to definitely add them to the upcoming release:
 
-```
+``` Bash
 $ git checkout develop
 Switched to branch 'develop'
 $ git merge --no-ff myfeature

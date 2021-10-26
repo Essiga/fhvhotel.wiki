@@ -2,7 +2,7 @@
 
 MVC is a design pattern used to decouple user-interface (view), data (model), and application logic (controller). This pattern helps to achieve separation of concerns.
 
-<img width=200 src="/Hexagonal Architecture/Pasted image 20211026104814.png" alt="">
+<img align="right" height=300 src="https://raw.githubusercontent.com/wiki/Essiga/fhvhotel/Hexagonal%20Architecture/Pasted%20image%20211026104814.png">
 
 -   The layers are stacked and request direction is from the upper layers to the lower layers.
 -   Generally, in a complex (web) application we have at least four layers: _Presentation, Application, Domain, Infrastructure_.

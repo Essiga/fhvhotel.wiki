@@ -96,4 +96,24 @@ FOLLOWING!
 
 
 
-## 6. Mapping Configurations
+## 6. Injecting the EntityManager
+After having defined the three Hibernate configuration files, we can now let Spring inject the EntityManager into our Repository implementations.
+Important:
+```@Component```: This annotation is needed for instancing and to be injected into other components.
+```@PersistenceContext```: This annotation is needed for injection with  with thread-awareness. It allows multiple threads by the repository (e.g. parallel incoming requests, eventual consistency processing).
+
+Below you can see the current status of our EntityManager:
+
+
+
+
+## 7. Connection Pool
+For better performance we will use a connection pool. Such a pool kepps a number of open connections to the Database.
+Therefore is not needed to drate a new connection for each request, which could be cost intensive.
+
+We will keep our pool simple and use the integrated Hikari connection pool. In case of timeouts the following configuration should be adjust:
+```
+spring.datasource.hikari.connectionTimeout=30000 
+spring.datasource.hikari.idleTimeout=600000 
+spring.datasource.hikari.maxLifetime=1800000
+```

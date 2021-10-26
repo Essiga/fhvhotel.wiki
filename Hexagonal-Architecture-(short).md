@@ -24,7 +24,7 @@ The Domain Objects are then used by a View in the Presentation Layer to build a 
 
 _Facts:_
 * Defines DTOs
-* Defines the Interfaces of the Services and for each Interface a class implementing it
+* Defines Interfaces of the Services and for each Interface a class implementing it
 * Application Services are invoked by UI Controllers from the Presentation Layer
 * Often, a Façade is used behind which the Application Services are hidden
 * Knows the Infrastructure Layer and deals with Persistence, Transactions and Security
@@ -33,8 +33,8 @@ _Facts:_
 ## Domain Layer
 
 is also called Business Layer
-* Defines the Models (e.g. Customer, Note, Invoice)
-* Defines the Repositories (e.g. NoteRepository)
+* Defines Models (e.g. Customer, Note, Invoice)
+* Defines Repositories (e.g. NoteRepository)
 * Contains only domain logic, is completely technology agnostic, does not know anything of the other layers and does not even know that it is being persisted
 * Used and manipulated by the Application Layer
 * Can be read by the Presentation Layer, however in general this should be avoided through the use of DTOs (Data Transfer Objects)

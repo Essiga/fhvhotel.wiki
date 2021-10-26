@@ -23,5 +23,7 @@ The Domain Objects are then used by a View in the Presentation Layer to build a 
 
 
 _Facts:_
+* Application Services are invoked by UI Controllers from the Presentation Layer
+* Often, a Façade is used behind which the Application Services are hidden
 * Knows the Infrastructure Layer and deals with Persistence, Transactions and Security
 * Triggers the sending of event-based notifications to other systems or E-Mails through the infrastructure

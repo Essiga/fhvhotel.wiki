@@ -2,11 +2,12 @@
 
 MVC is a design pattern used to decouple user-interface (view), data (model), and application logic (controller). This pattern helps to achieve separation of concerns.
 
-![[Pasted image 20211026104814.png]]
+[[/Hexagonal Architecture/Pasted image 20211026104814.png]]
 
 -   The layers are stacked and request direction is from the upper layers to the lower layers.
 -   Generally, in a complex (web) application we have at least four layers: _Presentation, Application, Domain, Infrastructure_.
-![[Pasted image 20211026104943.png]]
+
+[[/Hexagonal Architecture/Pasted image 20211026104943.png]]
 
 This approach allows replacement of entire layers as long as the interface is maintained.
 
@@ -16,14 +17,15 @@ This approach allows replacement of entire layers as long as the interface is ma
 -   There is **never a direct reference from lower to higher**.
 -   Presentation contains only code that addresses user view and request concerns. It **must not contain domain logic**.
 
-![[Pasted image 20211026105300.png]]
+[[/Hexagonal Architecture/Pasted image 20211026105300.png]]
 
 The Model-View-Controller (MVC) architectural pattern **separates presentation and interaction from data**. It divides an interactive application into three components that interact with each other:
 
 1.  The _Model_ component manages the system data and associated operations on that data.
 2.  The _View_ component defines and manages how the data of the model is presented to the user.
 3.  The _Controller_ component manages user interaction (e.g., key presses, mouse clicks, etc.). It acts as an intermediary between the model and the view and passes these interactions to the View and the Model.
-![[Pasted image 20211026125807.png]]
+
+[[/Hexagonal Architecture/Pasted image 20211026125807.png]]
 
 -   MVC has fundamentally two principal separations: **separating the presentation from the model** and **separating the controller from the view.**. Of these the **separation of presentation from model is one of the most fundamental principles of good software design**.
 
@@ -37,11 +39,11 @@ The Model-View-Controller (MVC) architectural pattern **separates presentation a
 
 An important question is how to render domain objects to the UI. Generally, the UI displays data much richer than a single _Aggregate_ and the user action results in commands applied to multiple Aggregates. The solution is to use _Data Transfer Objects_ (DTOs).
 
-![[Pasted image 20211026130915.png]]
+[[/Hexagonal Architecture/Pasted image 20211026130915.png]]
 
 A DTO does not contain any logic or behaviour, it is pruely data. It has no dependencies to any Domain Objects / Classes to make the Domain Model independent from the UI. The DTO is accessed in HTML templates when doing server-side rendering with Spring MVC.
 
-![[Pasted image 20211026131126.png]]
+[[/Hexagonal Architecture/Pasted image 20211026131126.png]]
 
 -   A DTO should be immutable once constructed, therefore avoid setters.
 -   Do not produce representations that are one-to-one mappings of domain model states with links to deeper states.
@@ -149,7 +151,7 @@ public class TenantIdentityServiceImpl implements TenantIdentityService {
 
 The UI controller is accessing the Application Layer, which can be seen as a Facade to the Domain Layer. **A Facade provides a unified interface to a set of interfaces in a subsystem. It defines a higher-level interface that makes the subsystem easier to use.**
 
-![[Pasted image 20211026133842.png]]
+[[/Hexagonal Architecture/Pasted image 20211026133842.png]]
 
 In our case the Application Layer Facade hides details of the Domain Layer and Application Service instantiation behind a common public interface, exposing access to the Application Service interfaces.
 
@@ -189,7 +191,7 @@ public class SomeApplicationService {
 
 Infrastructure provides technical capabilities for other parts of your application. It is good advice to use _DI_ when connecting infrastructure to the other components through interfaces. The infrastructure components implement interfaces which are exposed and used by the Presentation, Application and Domain Layer.
 
-![[Pasted image 20211026134600.png]]
+[[/Hexagonal Architecture/Pasted image 20211026134600.png]]
 
 A Repository implemented in Infrastructure for an interface defined in Domain.
 
@@ -248,7 +250,7 @@ When designed properly, the hexagon inside (the application and domain model) wi
 
 ## Separate Interfaces
 
-![[Pasted image 20211026112306.png]]
+[[/Hexagonal Architecture/Pasted image 20211026112306.png]]
 
 -   Breaks dependency between two parts of the system: **an implementation has a dependency to its interface but not vice versa.**
 -   The implementation package has a dependency to the interface package.
@@ -259,7 +261,7 @@ When designed properly, the hexagon inside (the application and domain model) wi
 
 Dependency Inversion is a process whereby objects define their dependencies (that is, the other objects they work with). It is implemented through _Dependency Injection_ (DI) managed by an _Inversion of Control_ (IoC) container (Spring).
 
-![[Pasted image 20211026112826.png]]
+[[/Hexagonal Architecture/Pasted image 20211026112826.png]]
 
 A component that provides low-level services (e.g. in the Infrastructure Layer) should depend on interfaces defined by high-level components (such as User Interface, Application, Domain Layers)
 
@@ -277,7 +279,7 @@ Dependency Injection has a number of benefits:
 #### What is a Dependency?
 
 Another Class your class needs to function.
-![[Pasted image 20211026113439.png]]
+[[/Hexagonal Architecture/Pasted image 20211026113439.png]]
 
 If you have a Model class that fetches data from a Database Object, we can say that your Model class has a dependency of that Database Object.
 

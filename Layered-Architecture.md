@@ -14,12 +14,13 @@ _Facts:_
 
 ## Application Layer
 
-consists basically of Application Services which are direct clients of the Domain Model. 
-They are invoked by UI Controllers from the Presentation Layer. 
-Often, a Façade is used behind which the Application Services are hidden. 
+consists basically of **Application Services** which are direct **clients of the Domain Model**. <br>
+An Application Service **accepts parameters from the User** Interface and **executes** some **command operations**
+on a **Repository** (a Repository accesses a database directly via sql-statements and holds this data). <br>
+With the command operations on a Repository, new data can be stored, or data can be modified, fetched, or deleted from the database. <br>
+If data is fetched, the **data is translated into domain objects/models**. <br>
+The Domain Objects are then used by a View in the Presentation Layer to build a dynamic html-file (by fetching the Attributes stored in the Domain Objects).
 
-An Application Service accepts parameters from the User Interface, uses a Repository (accesses a database directly via sql-statements and holds this data) to execute some command operations on the Repository.
-With the command operations on a Repository, new data can be stored, or data can be modified, fetched or deleted from the database
 
 _Facts:_
 * Knows the Infrastructure Layer and deals with Persistence, Transactions and Security

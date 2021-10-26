@@ -18,7 +18,7 @@ consists basically of **Application Services** which are direct **clients of the
 An Application Service **accepts parameters from the User** Interface and **executes** some **command operations**
 on a **Repository** (a Repository accesses a database directly via sql-statements and holds this data). <br>
 With the command operations on a Repository, new data can be stored, or data can be modified, fetched, or deleted from the database. <br>
-If data is fetched, the **data is translated into domain objects/models**. <br>
+If data is fetched, the **data is translated into Domain Objects/DTOs (Data Transfer Objects)**. <br>
 The Domain Objects are then used by a View in the Presentation Layer to build a dynamic html-file (by fetching the Attributes stored in the Domain Objects).
 
 

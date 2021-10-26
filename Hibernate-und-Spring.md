@@ -15,10 +15,10 @@ spring.h2.console.path=/h2-console
 
 ## 2. Hibernate
 ```
-spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.H2Dialect <br /> 
-spring.jpa.properties.hibernate.show_sql=true <br /> 
-spring.jpa.properties.hibernate.format_sql=true <br /> 
-spring.jpa.properties.hibernate.hbm2ddl.auto=create-drop <br /> <br /> 
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.H2Dialect
+spring.jpa.properties.hibernate.show_sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.properties.hibernate.hbm2ddl.auto=create-drop
 ```
 
 

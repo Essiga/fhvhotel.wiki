@@ -91,7 +91,7 @@ We will use XML based mapping files and save them as ```*.hdm.xml``` files. By t
 
 Below you can see the current status of our mapping files:
 
-```
+```XML
 <?xml version="1.0" encoding="UTF-8">
 <!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/HIbernate Mapping DTD 3.0//EN" "http://hibernate.sourceforge.net/hibenrate-mapping-3.0.dtd">
 

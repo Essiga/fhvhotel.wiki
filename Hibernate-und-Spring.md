@@ -2,13 +2,15 @@ All configurations are made in the ***application.properties*** file in the reso
 
 ## 1. Datasource
 ```
-spring.datasource.driver-class-name=org.h2.Driver <br /> 
-spring.datasource.url=jdbc:h2:mem:SCHEMANAME' <br /> 
-spring.datasource.username=root <br /> 
-spring.datasource.password=root <br /> <br /> 
+spring.datasource.driver-class-name=org.h2.Driver
+spring.datasource.url=jdbc:h2:mem:SCHEMANAME'
+spring.datasource.username=root
+spring.datasource.password=root 
+```
 
-spring.h2.console.enabled=true <br /> 
-spring.h2.console.path=/h2-console<br />
+```
+spring.h2.console.enabled=true
+spring.h2.console.path=/h2-console
 ```
 
 ## 2. Hibernate

@@ -1,4 +1,4 @@
-Class attribute names should not start with _ use the `this` keyword when necessary instead.
+Class attribute names should not start with `_` use the `this` keyword when necessary instead.
 
 Everything should be in english!
 

@@ -117,3 +117,9 @@ spring.datasource.hikari.connectionTimeout=30000
 spring.datasource.hikari.idleTimeout=600000 
 spring.datasource.hikari.maxLifetime=1800000
 ```
+
+
+
+
+## 8. Caching
+At the beginning we wont use caching.

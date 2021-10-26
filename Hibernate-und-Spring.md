@@ -77,4 +77,5 @@ At the beginning of this project we will write dummy data into the database. The
 For production use you do not want any create-drop behaviour,
 therefore you need to disable it by setting spring.jpa.properties.hibernate.hbm2ddl.auto to none.
 
-
+## 5. Mapping Configurations
+We will use XML based mapping files and save them as *.hdm.xml files. By the configuration of Hibernate in the ```application.properties``` files we tell Hibernate which mappings should be laoded by stetting hte spring.jpa.mappringressources with a comma sperate list of all Entites.

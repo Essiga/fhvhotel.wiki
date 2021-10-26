@@ -1,4 +1,12 @@
-All configurations are made in the ***application.properties*** file in the resouce folder. Spring Boot will configure the Data Source, Transaction and the Entity manager.
+All configurations are made in the ***application.properties*** file in the resouce folder. Spring Boot will configure the Data Source, Transaction and the Entity manager. In three files the configuartion must be made:
+
+
+* Testing for testing purposes (e.g. using a H2 in-memory DB) which goes into application.properties in the ```src/test/resources ``` folder.
+* Dev for production purposes (connecting to the production DB), which places the application.properties into the ```src/main/resources``` folder.
+* Production for development purposes (connecting to the local / H2 in-memory DB), which places the application.properties into the ```src/main/resources``` folder.
+
+
+
 
 ## 1. Datasource
 ```

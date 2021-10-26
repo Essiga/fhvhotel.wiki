@@ -2,7 +2,7 @@
 
 consists basically of three components that interact with each other:
 
-* **Model:** is an object storing data that will be presented by a view to the user
+* **Model:** is a Domain Object storing data that will be presented by a view to the user
 * **View:** is basically a dynamically generated html-file which presents data stored in a model to a user
 * **Controller:** manages user interactions (e.g. key presses, mouse clicks etc.) and executes application logic (calls application services, which call functions that create models)
 

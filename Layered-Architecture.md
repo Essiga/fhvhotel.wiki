@@ -1,4 +1,4 @@
-# Presentation Layer:
+# Presentation Layer
 
 consists basically of three components that interact with each other:
 
@@ -6,7 +6,7 @@ consists basically of three components that interact with each other:
 * **View:** is basically a dynamically generated html-file which presents data stored in a model to a user
 * **Controller:** manages user interactions (e.g. key presses, mouse clicks etc.) and executes application logic (calls application services, which call functions that create models)
 
-# Application Layer:
+# Application Layer
 
 consists basically of Application Services which are direct clients of the Domain Model. 
 They are invoked by UI Controllers from the Presentation Layer. 

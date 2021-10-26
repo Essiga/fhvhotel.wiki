@@ -91,7 +91,46 @@ We will use XML based mapping files and save them as ```*.hdm.xml``` files. By t
 
 Below you can see the current status of our mapping files:
 
-FOLLOWING!
+```
+<?xml version="1.0" encoding="UTF-8">
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/HIbernate Mapping DTD 3.0//EN" "http://hibernate.sourceforge.net/hibenrate-mapping-3.0.dtd">
+
+<hibernate-mapping package="at.fhv.tku8427.hibernate">   @sequenceGenerator(name="bookingId" sequenceName="bookingId_seq", allocation size=1)
+
+
+    <class name="customer" table="tCustomer">
+        <id name="id" type="integer">
+            <column name="id" />
+            <generator class="sequence"></generator>
+        </id>
+
+        <property name="firstName" column="firstName" type="java.lang.String" />
+        <property name="lastName" column="lastName" type="java.lang.String" />
+        <property name="birthdate" column="birthdate" type="date" />
+        <property name="street" column="street" type="java.lang.String" />
+        <property name="zipcode" column="zipcode" type="integer" />
+        <property name="city" column="city" type="java.lang.String" />
+        <property name="country" column="country" type="java.lang.String" />
+
+
+        <one-to-many name="customerBooking" class="booking"/>
+    </class>
+
+    <class name="booking" table="tBooking">
+        <id name="id" type="integer">
+            <column name="id" />
+            <generator class="sequence"></generator>
+        </id>
+
+        <property name="fromDate" column="firstName" type="date" />
+        <property name="toDate" column="firstName" type="date" />
+        <property name="bookedCategory" column="firstName" type="java.lang.String" />
+        <property name="status" column="firstName" type="java.lang.String" />
+    </class>
+
+</hibernate-mapping>
+```
+
 
 
 

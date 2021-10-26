@@ -37,3 +37,12 @@ is also called Business Layer
 * Used and manipulated by the Application Layer
 * Can be read by the Presentation Layer, however in general this should be avoided through the use of DTOs (Data Transfer Objects)
 
+## Infrastructure Layer
+
+provides technical capabilities for other parts of your application. <br>
+The infrastructure components implement interfaces which are exposed and used by the Presentation, Application and Domain Layer.
+
+* Does not know anything about the other layers
+* Used by the Application (and maybe the Presentation) Layer
+* Provides various services (Persistence, E-Mail, Messaging) to the other layers
+

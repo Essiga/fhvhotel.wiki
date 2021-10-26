@@ -27,3 +27,13 @@ _Facts:_
 * Often, a Façade is used behind which the Application Services are hidden
 * Knows the Infrastructure Layer and deals with Persistence, Transactions and Security
 * Triggers the sending of event-based notifications to other systems or E-Mails through the infrastructure
+
+## Domain Layer
+
+is also called Business Layer
+* Contains the Models (e.g. Customer, Note, Invoice)
+* Contains the Repositories (e.g. NoteRepository)
+* Contains only domain logic, is completely technology agnostic, does not know anything of the other layers and does not even know that it is being persisted
+* Used and manipulated by the Application Layer
+* Can be read by the Presentation Layer, however in general this should be avoided through the use of DTOs (Data Transfer Objects)
+

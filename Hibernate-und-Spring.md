@@ -21,6 +21,9 @@ spring.h2.console.enabled=true
 spring.h2.console.path=/h2-console
 ```
 
+
+
+
 ## 2. Hibernate
 ```
 spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.H2Dialect
@@ -28,6 +31,7 @@ spring.jpa.properties.hibernate.show_sql=true
 spring.jpa.properties.hibernate.format_sql=true
 spring.jpa.properties.hibernate.hbm2ddl.auto=create-drop
 ```
+
 
 
 
@@ -44,6 +48,8 @@ The file should be placed in the ressources folder of our project.
 spring.jpa.properties.hibernate.hbm2ddl.auto=create-drop
 ```
 By using this line, Spring will create our schema based on our Mapping file.
+
+
 
 
 ## 4. Load DB SQL Script
@@ -77,5 +83,17 @@ At the beginning of this project we will write dummy data into the database. The
 For production use you do not want any create-drop behaviour,
 therefore you need to disable it by setting spring.jpa.properties.hibernate.hbm2ddl.auto to none.
 
+
+
+
 ## 5. Mapping Configurations
 We will use XML based mapping files and save them as ```*.hdm.xml``` files. By the configuration of Hibernate in the ```application.properties``` files we tell Hibernate which mappings should be laoded by stetting hte spring.jpa.mappringressources with a comma sperate list of all Entites.
+
+Below you can see the current status of our mapping files:
+
+FOLLOWING!
+
+
+
+
+## 6. Mapping Configurations

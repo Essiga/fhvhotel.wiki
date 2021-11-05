@@ -1,3 +1,10 @@
+## Guidelines
+
+* Only Domain Models are persisted in a Database
+* The Application Layer never receives Domain Models
+* The Application Layer receives "Form-Objects" storing Data from Forms (user input) (datatransport from View Layer to Infrastructure Layer -> down)
+* The Application Layer receives "DTOs" storing Data from Database (datatransport from Infrastructure Layer to View Layer -> up)
+
 ## Presentation Layer
 
 consists basically of three components that interact with each other:
